@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card Example</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Courgette&family=Fira+Sans:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f0f0f0;
+    }
+
+    .card-container {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 100px;
+    }
+
+    .titles {
+      text-align: center;
+      margin-top: 30px;
+
+    }
+
+    .titles h1 {
+      font-family: 'Courgette', cursive;
+      font-size: 2.5em;
+      margin: 0;
+    }
+
+    .titles h3 {
+      font-family: 'Fira Sans', sans-serif;
+      font-size: 1.2em;
+      color: #555;
+
+    }
+
+    .card-container {
+      margin-top: -1px
+    }
+
+    .card {
+      width: 400px;
+      height: 600px;
+      perspective: 1000px;
+    }
+
+    .card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.6s;
+      transform-style: preserve-3d;
+    }
+
+    .card:hover .card-inner {
+      transform: rotateY(180deg);
+    }
+
+    .card-front,
+    .card-back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #fff;
+      box-sizing: border-box;
+    }
+
+    .card-front img {
+      max-width: 100%;
+      max-height: 75%;
+      border-radius: 8px;
+      margin-bottom: 60px;
+    }
+
+    .card-front p {
+      font-family: 'Fira Sans', sans-serif;
+      font-size: 2em;
+      font-weight: bold;
+      color: #000;
+      margin: 0;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .card-back {
+      background: #ffffff;
+      color: #000000;
+      transform: rotateY(180deg);
+      padding: 10px;
+      overflow-y: auto;
+    }
+
+    /* Poster Design */
+    .poster {
+      background: #fff;
+      width: 100%;
+      height: 100%;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+
+    }
+    .img-container {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #fff;
+      padding: 10px 0;
+    }
+
+    .poster img {
+      width: 55%;
+      display: flex;
+
+    }
+
+    .poster-content {
+      display: flex;
+      flex-wrap: wrap;
+      gap:50px;
+      height: min-content;
+      padding: 15px;
+      text-align: left;
+      flex: 1;
+      overflow: hidden;
+    }
+
+    .poster-content h2 {
+      font-size: 18px;
+      font-weight: bold;
+      font-family: 'courgette';
+    }
+
+    .poster-content h3 {
+       margin-top: -10px;  
+      font-size: 18px;
+      color: #444;
+    }
+
+    .colors {
+      display: flex;
+      gap: 5px;
+      margin: 8px 0;
+    }
+
+    .color-box {
+      width: 20px;
+      height: 20px;
+      border-radius: 3px;
+    }
+
+    .tracks {
+      font-size: 12px;
+      line-height: 1.4;
+    }
+
+    
+    .signature {
+      margin-top:-50px;
+      font-family: "Brush Script MT", cursive;
+      font-size: 14px;
+      margin-left: 260px;
+      margin-bottom: 20px;
+    }
+
+    .footer {
+      font-size: 10px;
+      margin-top: -76px;
+      display: flex;
+      justify-content: space-between;
+      color: #333;
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="titles">
+    <h1>My Favorite Albums</h1>
+    <h3>Hover over the cards to see more details</h3>
+  </div>
+  <div class="card-container">
+
+    <!-- Card 1 -->
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="img/p-197521-full.jpg" alt="">
+          <p>After Hours</p>
+        </div>
+        <div class="card-back">
+          <div class="poster">
+
+            <img src="img/p-197521-full.jpg" alt="After Hours Poster">
+            <div class="poster-content">
+              
+              <div class="tracks">
+                1. Alone Again <br>
+                2. Too Late <br>
+                3. Hardest To Love <br>
+                4. Scared To Live <br>
+                5. Snowchild <br>
+                6. Escape From LA <br>
+                7. Heartless <br>
+                8. Faith <br>
+                9. Blinding Lights <br>
+                10. In Your Eyes <br>
+                11. Save Your Tears
+              </div>
+              <div class="2column">
+                <div class="colors">
+                <div class="color-box" style="background:#900d0d;"></div>
+                <div class="color-box" style="background:#c92a2a;"></div>
+                <div class="color-box" style="background:#000;"></div>
+              </div>
+              <h2>THE WEEKND</h2>
+              <h3>AFTER HOURS</h3>
+              </div>
+               <div class="signature">Abel Tesfaye</div>
+              <div class="footer">
+                <span>LABEL: XO, Republic</span>
+                <span>Released: Mar 20, 2020</span>
+              </div>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="img/81HCn-4ogxL._AC_SL1500_.jpg" alt="">
+          <p>Astroworld</p>
+        </div>
+        <div class="card-back">
+          <div class="poster">
+            <div class="img-container"><img src="img/81HCn-4ogxL._AC_SL1500_.jpg" alt="Astroworld Poster"></div>
+
+            <div class="poster-content">
+              
+              <div class="tracks">
+                1. STARGAZING <br>
+                2. CAROUSEL <br>
+                3. SICKO MODE <br>
+                4. R.I.P. SCREW <br>
+                5. STOP TRYING TO BE GOD <br>
+                6. NO BYSTANDERS <br>
+                7. SKELETONS <br>
+                8. WAKE UP <br>
+                9. 5% TINT <br>
+                10. NC-17 <br>
+                11. ASTROTHUNDER <br>
+                12. YOSEMITE <br>
+                13. CAN'T SAY <br>
+                14. WHO? WHAT! <br>
+                15. BUTTERFLY EFFECT <br>
+                16. HOUSTONFORNICATION <br>
+                17. COFFEE BEAN
+              </div>
+              <div class="2column">
+                
+              <div class="colors">
+                <div class="color-box" style="background:#a56a2f;"></div>
+                <div class="color-box" style="background:#c89c58;"></div>
+                <div class="color-box" style="background:#6a4b2e;"></div>
+                <div class="color-box" style="background:#0077c5;"></div>
+              </div>
+              <h2>TRAVIS SCOTT</h2>
+              <h3>ASTROWORLD</h3>
+              </div>
+              <div class="signature">Jacques Webster</div>
+              <div class="footer">
+                <span>LABEL: Cactus Jack, Grand Hustle</span>
+                <span>Released: Aug 3, 2018</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Card 3 -->
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="img/s-l1200 (1).jpg" alt="">
+          <p>IGOR</p>
+        </div>
+        <div class="card-back">
+          <div class="poster">
+            <img src="img/s-l1200 (1).jpg" alt="IGOR Poster">
+            <div class="poster-content">
+             
+              <div class="tracks">
+                1. IGOR'S THEME <br>
+                2. EARFQUAKE <br>
+                3. I THINK <br>
+                4. EXACTLY WHAT YOU RUN FROM YOU END UP CHASING <br>
+                5. RUNNING OUT OF TIME <br>
+                6. NEW MAGIC WAND <br>
+                7. A BOY IS A GUN* <br>
+                8. PUPPET <br>
+                9. WHAT'S GOOD <br>
+                10. GONE, GONE / THANK YOU <br>
+                11. I DON'T LOVE YOU ANYMORE <br>
+                12. ARE WE STILL FRIENDS?
+              </div>
+              <div class="2column">
+                 <div class="colors">
+                <div class="color-box" style="background:#f7c6b7;"></div>
+                <div class="color-box" style="background:#000;"></div>
+                <div class="color-box" style="background:#e7a4b4;"></div>
+              </div>
+              <h2>TYLER, THE CREATOR</h2>
+              <h3>IGOR</h3>
+              </div>
+              <div class="signature">Tyler Okonma</div>
+              <div class="footer">
+                <span>LABEL: Columbia</span>
+                <span>Released: May 17, 2019</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
